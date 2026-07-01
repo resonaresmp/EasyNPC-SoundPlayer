@@ -1,0 +1,15 @@
+{
+  "easynpc_soundplayer.gui.button": "♪ Звуки",
+  "easynpc_soundplayer.gui.title": "Звуки НПС",
+  "easynpc_soundplayer.gui.kind_dialog": "На: реплику",
+  "easynpc_soundplayer.gui.kind_trigger": "На: триггер",
+  "easynpc_soundplayer.gui.sound": "ID звука",
+  "easynpc_soundplayer.gui.volume": "Гром.",
+  "easynpc_soundplayer.gui.pitch": "Тон",
+  "easynpc_soundplayer.gui.add": "Добавить",
+  "easynpc_soundplayer.gui.test": "Тест",
+  "easynpc_soundplayer.gui.clear": "Очистить",
+  "easynpc_soundplayer.gui.list_header": "Привязанные звуки (%s):",
+  "easynpc_soundplayer.gui.no_dialogs": "(нет реплик)",
+  "easynpc_soundplayer.gui.bad_sound": "Неверный ID звука"
+}

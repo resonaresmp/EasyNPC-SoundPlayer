@@ -1,0 +1,15 @@
+{
+  "easynpc_soundplayer.gui.button": "♪ Sounds",
+  "easynpc_soundplayer.gui.title": "NPC Sounds",
+  "easynpc_soundplayer.gui.kind_dialog": "On: Dialog",
+  "easynpc_soundplayer.gui.kind_trigger": "On: Trigger",
+  "easynpc_soundplayer.gui.sound": "Sound id",
+  "easynpc_soundplayer.gui.volume": "Vol",
+  "easynpc_soundplayer.gui.pitch": "Pitch",
+  "easynpc_soundplayer.gui.add": "Add",
+  "easynpc_soundplayer.gui.test": "Test",
+  "easynpc_soundplayer.gui.clear": "Clear all",
+  "easynpc_soundplayer.gui.list_header": "Bound sounds (%s):",
+  "easynpc_soundplayer.gui.no_dialogs": "(no dialogs)",
+  "easynpc_soundplayer.gui.bad_sound": "Invalid sound id"
+}
